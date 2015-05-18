@@ -4,17 +4,30 @@ This is my attempt at a gettings started page on the wiki, the following is how 
 
 _Note: I'm using Ubuntu 14 for this installation, although this should work with other similar distributions._
 
-1. sudo apt-get install npm apache2 php5 git unzip -y
-2. cd /var/www/html
-3. rm index.html
-4. git clone https://github.com/mezod/multikanban.git
-5. npm install
-6. npm install -g bower
-7. bower install
-8. I then moved the app folder to the root server directory (/var/www/html/)
-9. I created a folder in /app/scripts/**vendor**, vendor being the folder I created.
-10. I then moved the bower_components to the newly created vendor folder.
-11. I then edited the following line in app/index.html
+1. Install the required packages
+```sudo apt-get install npm apache2 php5 git unzip -y```
+2. Goto your root web server directory.
+```cd /var/www/html```
+3. Remove the any default, preinstalled files.
+```rm index.html```
+4. Download multikanban from the github repo.
+```git clone https://github.com/mezod/multikanban.git```
+5. Install the requirements based on _package.json_
+```npm install```
+6. Install bower
+```npm install -g bower```
+7. Install requirements from _bower.json_
+```bower install```
+8. Move the app folder to the root web server directory (/var/www/html/)
+```cd /var/www/html/app```
+```mv * ../```
+```rm app -R```
+9. Create a folder in scripts/, called vendor.
+```mkdir /var/www/html/scripts/vendor/```
+10. Move the bower_components folder contents to the newly created vendor folder.
+```cd /bower_components/```
+```mv * /var/www/html/scripts/vendor/```
+11. Change the following lines in index.html
 ```HTML
 <link rel="stylesheet" media="screen" href="/multikanban/app/styles/styles.css" type="text/css" />
 ```
