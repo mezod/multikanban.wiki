@@ -8,7 +8,7 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
 ```sudo apt-get install npm apache2 php5 git unzip -y```
 
-2. Goto your root web server directory.
+1. Goto your root web server directory.
 
 ```cd /var/www/html```
 
@@ -16,23 +16,23 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
 ```rm index.html```
 
-4. Download multikanban from the github repo.
+1. Download multikanban from the github repo.
 
 ```git clone https://github.com/mezod/multikanban.git```
 
-5. Install the requirements based on _package.json_
+1. Install the requirements based on _package.json_
 
 ```npm install```
 
-6. Install bower
+1. Install bower
 
 ```npm install -g bower```
 
-7. Install requirements from _bower.json_
+1. Install requirements from _bower.json_
 
 ```bower install```
 
-8. Move the app folder to the root web server directory (/var/www/html/)
+1. Move the app folder to the root web server directory (/var/www/html/)
 
 ```cd /var/www/html/app```
 
@@ -40,17 +40,17 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
 ```rm app -R```
 
-9. Create a folder in scripts/, called vendor.
+1. Create a folder in scripts/, called vendor.
 
 ```mkdir /var/www/html/scripts/vendor/```
 
-10. Move the bower_components folder contents to the newly created vendor folder.
+1. Move the bower_components folder contents to the newly created vendor folder.
 
 ```cd /bower_components/```
 
 ```mv * /var/www/html/scripts/vendor/```
 
-11. Change the following lines in index.html
+1. Change the following lines in index.html
 
 from
 
