@@ -29,6 +29,7 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 ```npm install -g bower```
 
 7. Install requirements from _bower.json_
+
 ```bower install```
 
 8. Move the app folder to the root web server directory (/var/www/html/)
