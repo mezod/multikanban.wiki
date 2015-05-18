@@ -8,7 +8,7 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
 ### Multikanban Front End Install/Setup ###
 
-1. Install the required packages.
+1. Install the required packages (also install mysql-server if you plan on using the web server as the database server as well).
 
   ```sudo apt-get install npm apache2 php5 git unzip mysql-server mysql-client php5-mysql -y```
 
@@ -121,5 +121,37 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
   ```php composer.phar install```
 
+1. Change the database details in Application.php (Around line 103).
+
+  ```cd /var/www/html/multikanban-api/src/multikanban/multikanban/```
+
+  ```nano Application.php```
+
+  from
+
+  ```PHP
+   $this->register(new DoctrineServiceProvider(), array(
+            'db.options' => array(
+            'dbname' => 'multikanban',
+            'user' => 'root',
+            'password' => 'root',
+            'host' => 'localhost',
+            'driver' => 'pdo_mysql',
+            ),
+        ));
+  ```
+  to
+
+  ```PHP
+   $this->register(new DoctrineServiceProvider(), array(
+            'db.options' => array(
+            'dbname' => 'YOUR DATABASE NAME HERE',
+            'user' => 'YOUR USERNAME HERE',
+            'password' => 'YOUR PASSWORD HERE',
+            'host' => 'YOUR MYSQL HOST HERE (PUT localhost IF YOURE USING THE WEB SERVER AS THE DATABASE SERVER',
+            'driver' => 'pdo_mysql',
+            ),
+        ));
+  ```
 
 **This worked for me, apart from the fact that the api seems incomplete, I will check with the project author about this. For additional help refer to the [author's blog](http://blog.joanboixados.com/deploying-multikanban/).**
