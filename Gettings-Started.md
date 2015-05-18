@@ -1,8 +1,12 @@
-Welcome to the multikanban wiki!
+#Welcome to the multikanban wiki!#
+
+##Getting Started##
 
 This is my attempt at a gettings started page on the wiki, the following is how I got MultiKanBan working:
 
 _Note: I'm using Ubuntu 14 for this installation, although this should work with other similar distributions._
+
+### Multikanban Front End Install/Setup ###
 
 1. Install the required packages.
 
@@ -82,4 +86,6 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
   ```HTML
   <script data-main="scripts/main.js" src="scripts/vendor/requirejs/require.js"></script>
   ```
+
+### Multikanban Back End Install/Setup ###
 
