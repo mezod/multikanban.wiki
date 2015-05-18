@@ -22,11 +22,15 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
   ```sudo apt-get install -y nodejs```
 
+1. Install Composer
+
+  ```curl -sS https://getcomposer.org/installer | php```
+
 1. Goto your root web server directory.
 
   ```cd /var/www/html```
 
-1. Remove the any default, preinstalled files.
+1. Remove the any default, pre installed files.
 
   ```rm index.html```
 
@@ -113,4 +117,9 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
   ```rm -r multikanban-api-master```
 
-**This worked for me, apart from the fact that the api seems incomplete, I will check with the project author about this.**
+1. Install PHP requirements with Composer
+
+  ```php composer.phar install```
+
+
+**This worked for me, apart from the fact that the api seems incomplete, I will check with the project author about this. For additional help refer to the [author's blog](http://blog.joanboixados.com/deploying-multikanban/).**
