@@ -89,3 +89,28 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
 ### Multikanban Back End Install/Setup ###
 
+2. Create folder 'multikanban-api' in the root web server folder.
+
+  ```mkdir /var/www/html/multikanban-api/```
+
+2. Download the [multikanban api repo](https://github.com/mezod/multikanban-api) into that folder.
+
+  ```cd /var/www/html/multikanban-api/```
+
+  ```wget https://github.com/mezod/multikanban-api/archive/master.zip```
+
+2. Unzip the repo.
+
+  ```unzip master.zip```
+
+2. Move all the files into /multikanban-api/
+
+  ```cd multikanban-api-master```
+
+  ```mv * ../```
+
+  ```cd ../```
+
+  ```rm -r multikanban-api-master```
+
+**This worked for me, apart from the fact that the api seems incomplete, I will check with the project author about this.**
