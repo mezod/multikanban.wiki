@@ -12,11 +12,11 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
   Download and run setup script for node.js 0.12.
 
-  curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash -
+  ```curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash -```
 
   Download and install node.js itself.
 
-  sudo apt-get install -y nodejs
+  ```sudo apt-get install -y nodejs```
 
 1. Goto your root web server directory.
 
