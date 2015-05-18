@@ -4,9 +4,19 @@ This is my attempt at a gettings started page on the wiki, the following is how 
 
 _Note: I'm using Ubuntu 14 for this installation, although this should work with other similar distributions._
 
-1. Install the required packages
+1. Install the required packages.
 
   ```sudo apt-get install npm apache2 php5 git unzip -y```
+
+1. Install node.js.
+
+  Download and run setup script for node.js 0.12.
+
+  curl -sL https://deb.nodesource.com/setup_0.12 | sudo bash -
+
+  Download and install node.js itself.
+
+  sudo apt-get install -y nodejs
 
 1. Goto your root web server directory.
 
@@ -50,7 +60,7 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
   ```mv * /var/www/html/scripts/vendor/```
 
-1. Change the following lines in index.html
+1. Change the following lines in index.html.
 
   from
 
