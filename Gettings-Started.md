@@ -8,11 +8,11 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
 ```sudo apt-get install npm apache2 php5 git unzip -y```
 
-2. Goto your root web server directory.
+1. Goto your root web server directory.
 
 ```cd /var/www/html```
 
-3. Remove the any default, preinstalled files.
+1. Remove the any default, preinstalled files.
 
 ```rm index.html```
 
