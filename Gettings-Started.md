@@ -10,7 +10,7 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
 1. Install the required packages.
 
-  ```sudo apt-get install npm apache2 php5 git unzip -y```
+  ```sudo apt-get install npm apache2 php5 git unzip mysql-server mysql-client php5-mysql -y```
 
 1. Install node.js.
 
