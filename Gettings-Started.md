@@ -15,11 +15,18 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 9. I created a folder in /app/scripts/**vendor**, vendor being the folder I created.
 10. I then moved the bower_components to the newly created vendor folder.
 11. I then edited the following line in app/index.html
-
-    <link rel="stylesheet" media="screen" href="/multikanban/app/styles/styles.css" type="text/css" />
+```HTML
+<link rel="stylesheet" media="screen" href="/multikanban/app/styles/styles.css" type="text/css" />
+```
 to be
-    <link rel="stylesheet" media="screen" href="styles/styles.css" type="text/css" />
+```HTML
+<link rel="stylesheet" media="screen" href="styles/styles.css" type="text/css" />
+```
 and
-    <script data-main="/multikanban/app/scripts/main.js" src="/multikanban/app/scripts/vendor/requirejs/require.js"></script>
+```HTML
+<script data-main="/multikanban/app/scripts/main.js" src="/multikanban/app/scripts/vendor/requirejs/require.js"></script>
+```
 to be
-    <script data-main="scripts/main.js" src="scripts/vendor/requirejs/require.js"></script>
+```HTML
+<script data-main="scripts/main.js" src="scripts/vendor/requirejs/require.js"></script>
+```
