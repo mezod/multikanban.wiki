@@ -8,7 +8,7 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
 ```sudo apt-get install npm apache2 php5 git unzip -y```
 
-1. Goto your root web server directory.
+2. Goto your root web server directory.
 
 ```cd /var/www/html```
 
@@ -74,8 +74,7 @@ to
 ```
 
 
-1. First ordered list item
-2. Another item
+
 ⋅⋅* Unordered sub-list. 
 1. Actual numbers don't matter, just that it's a number
 ⋅⋅1. Ordered sub-list
