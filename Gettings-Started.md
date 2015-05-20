@@ -26,6 +26,12 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
   ```curl -sS https://getcomposer.org/installer | php```
 
+1. Enable the mod_rewrite module in Apache.
+
+  ```a2enmod rewrite```
+
+  ```service apache2 restart```
+
 1. Goto your root web server directory.
 
   ```cd /var/www/html```
