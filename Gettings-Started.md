@@ -46,6 +46,8 @@ _Note: I'm using Ubuntu 14 for this installation, although this should work with
 
 1. Install the requirements based on _package.json_
 
+  ```cd multikanban```
+
   ```npm install```
 
 1. Install bower
